@@ -6,7 +6,7 @@ The goal is to allow you to navigate seamlessly through the Quality Assurance ar
 
 *for now, you can visit all the unsorted elements in other tools section:*
 
-### [https://github.com/algosup/2023-2024-project-4-sportshield-team-7/wiki/%F0%9F%9B%A0%EF%B8%8F-Other-Tools](🛠️ Other Tools)
+### [🛠️ Other Tools](https://github.com/algosup/2023-2024-project-4-sportshield-team-7/wiki/%F0%9F%9B%A0%EF%B8%8F-Other-Tools)
 
 ***
 
