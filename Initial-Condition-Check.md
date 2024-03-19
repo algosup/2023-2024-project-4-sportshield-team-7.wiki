@@ -1,5 +1,3 @@
-# Initial Condition Check
-
 The following is the list of all hardware components that can be initially tested before proceeding further with the development of the solution.
 
 ```mermaid
