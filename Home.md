@@ -12,7 +12,7 @@ The goal is to allow you to navigate seamlessly through the Quality Assurance ar
 
 Testing of the SportShield project has been divided into 4 main categories:
 
-## [📟 Hardware Testing](https://github.com/algosup/2023-2024-project-4-sportshield-team-7/wiki/Hardware-Testing)
+## [📟 Hardware Testing](https://github.com/algosup/2023-2024-project-4-sportshield-team-7/wiki/Test-Field:-Hardware-Testing)
 
 ## 👨‍💻 Software Testing
 
