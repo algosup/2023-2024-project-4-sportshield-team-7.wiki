@@ -4,14 +4,18 @@ This is the main testing hub, centralizing all testing documentation and activit
 
 The goal is to allow you to navigate seamlessly through the Quality Assurance artifacts, whether it is planned tests, documentation, executed tasks, automation, and extensive tests results, the info here aims to be more complete than what can be found in the test plan.
 
+*for now, you can visit all the unsorted elements in other tools section:*
+
+### 🛠️ Other tools
+
 ***
 
 Testing of the SportShield project has been divided into 4 main categories:
 
-# [📟 Hardware Testing](https://github.com/algosup/2023-2024-project-4-sportshield-team-7/wiki/Hardware-Testing)
+## [📟 Hardware Testing](https://github.com/algosup/2023-2024-project-4-sportshield-team-7/wiki/Hardware-Testing)
 
-# 👨‍💻 Software Testing
+## 👨‍💻 Software Testing
 
-# 📑 Deliverables
+## 📑 Deliverables
 
-# 🔨 Processes
+## 🔨 Processes
