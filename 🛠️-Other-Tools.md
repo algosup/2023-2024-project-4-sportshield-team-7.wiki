@@ -12,7 +12,7 @@ The first digit corresponds to the test field, which can have 4 different values
 - 2 --> Deliverables Testing Field
 - 3 --> Processes Testing Field
 
-In this case, the first two digits are `0`, corresponding to the hardware field
+In this case, the first digit is `0`, corresponding to the hardware field
 
 #### Test Suite
 
