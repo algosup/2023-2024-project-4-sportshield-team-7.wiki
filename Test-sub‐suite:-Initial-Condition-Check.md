@@ -1,5 +1,8 @@
 The following is the list of all hardware components that can be initially tested before proceeding further with the development of the solution.
 
+<details><summary><ins><em>Click to show graph Overview...</em></ins></summary>
+
+
 ```mermaid
 graph LR
     IPC(Initial Physical Condition Check) --> XBS(Xiao BLE Sense)
@@ -39,3 +42,7 @@ graph LR
     classDef default fill:#AFEEEE,stroke:#5F9EA0,stroke-width:1px;
 
 ```
+
+</details>
+
+
