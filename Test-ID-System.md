@@ -1,6 +1,6 @@
 Consider the following test ID:
 
-> `Test ID: 0000800`
+> `Test ID: 0000500`
 
 The ID needs to be read as such: `0-00-08-00`
 
@@ -22,7 +22,7 @@ In this example, it is `00`, which corresponds to the Initial Condition Check.
 
 #### Test Sub-suite
 
-The two following digits `08` represent the test sub-suite, which help break down the test categories even further. 
+The two following digits `05` represent the test sub-suite, which help break down the test categories even further. 
 
 In the context of "Initial Condition Check", a sub-suite is allocated to each component that needs to be checked at the beginning of the project.
 
