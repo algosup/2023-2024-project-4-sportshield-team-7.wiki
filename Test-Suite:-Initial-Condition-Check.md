@@ -1,5 +1,7 @@
 The following is the list of all hardware components that can be initially tested before proceeding further with the development of the solution.
 
+Represented by Test Ids `000XXXX`
+
 <details><summary><ins><em>Click to show graph Overview...</em></ins></summary>
 
 
