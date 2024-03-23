@@ -2,7 +2,7 @@ Consider the following test ID:
 
 > `Test ID: 0000500`
 
-The ID needs to be read as such: `0-00-08-00`
+The ID needs to be read as such: `0-00-05-00`
 
 #### Test Field
 
