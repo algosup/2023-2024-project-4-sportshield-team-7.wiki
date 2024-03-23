@@ -26,7 +26,7 @@ The two following digits `05` represent the test sub-suite, which help break dow
 
 In the context of "Initial Condition Check", a sub-suite is allocated to each component that needs to be checked at the beginning of the project.
 
-Here `05` corresponds to the tests linked to the battery component
+Here, `05` corresponds to the tests linked to the battery component
 
 #### Test number
 
