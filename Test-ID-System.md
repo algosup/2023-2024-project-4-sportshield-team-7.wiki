@@ -26,11 +26,13 @@ The two following digits `05` represent the test sub-suite, which help break dow
 
 In the context of "Initial Condition Check", a sub-suite is allocated to each component that needs to be checked at the beginning of the project.
 
-Here `08` corresponds to the tests linked to the battery component
+Here `05` corresponds to the tests linked to the battery component
 
 #### Test number
 
 Finally, the last two digits `00` represent the test number within the sub-suite. In our example, it is a test for compliance of the voltage readings of the battery with its specifications.
 
-Therefore, `Test 0000800` refers to: Hardware > Initial Condition Check > Battery > Voltage Reading Test
+Therefore, `Test 0000500` refers to: Hardware > Initial Condition Check > Battery > Voltage Reading Test
+
+
 
