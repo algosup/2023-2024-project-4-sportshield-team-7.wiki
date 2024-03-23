@@ -16,9 +16,9 @@ In this case, the first digit is `0`, corresponding to the hardware field
 
 #### Test Suite
 
-The two following digits correspond to the test suite, which are a family of test sub-suites that usually have a common objective or time frame.
+The two following digits correspond to the test suite, which are a family of test suites that usually have a common objective or time frame.
 
-In this example, it is `00`, which corresponds to the Initial Condition Check.
+In this example, it is `00`, which corresponds to the Initial Condition Check, which is the check performed upon receiving the hardware.
 
 #### Test Sub-suite
 
