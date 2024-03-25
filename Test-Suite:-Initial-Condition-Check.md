@@ -33,7 +33,7 @@ graph LR
 
     Buzzer --> PerfTest(00 - Performance Test)
 
-    Battery --> VoltCap(00 - Voltage and Capacity)
+    Battery --> VoltCap(00 - Voltage Test)
     Battery --> ChargeDischarge(01 - Charge/Discharge cycles)
     Battery --> TempMon(02 - Temperature Monitoring)
 
